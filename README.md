@@ -72,6 +72,10 @@ Architecture triples:
 
 - A small number of sub-features that rely on host tools may be unavailable on very restricted systems.
 
+### License
+
+This project redistributes a static build of **lspci (pciutils)** under the **GNU GPL-2.0** license; see [LICENSE](LICENSE) for the full text. The upstream source and copyright belong to the original authors.
+
 ---
 
 ## 简体中文
@@ -142,6 +146,10 @@ make -j4
 
 - 在受限严重的系统上，个别依赖宿主工具的子功能可能不可用。
 
+### 许可证
+
+本项目以 **GNU GPL-2.0** 许可证重新分发 **lspci (pciutils)** 的静态构建，完整文本见 [LICENSE](LICENSE)。上游源码与版权归原作者所有。
+
 ---
 
 ## 繁體中文
@@ -211,3 +219,6 @@ make -j4
 ### 已知限制
 
 - 在受限嚴重的系統上，個別依賴宿主工具的子功能可能無法使用。
+### 授權條款
+
+本計畫以 **GNU GPL-2.0** 授權條款重新散佈 **lspci (pciutils)** 的靜態建構，完整內容見 [LICENSE](LICENSE)。上游原始碼與版權歸原作者所有。
